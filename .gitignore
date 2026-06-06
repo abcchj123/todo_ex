@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build
+.next/
+out/
+
+# Environment
+.env
+.env.local
+.env.*.local
+.mcp.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+
+# Testing
+coverage/
+
+# Drizzle
+drizzle/meta/
+
+# reference docs
+/reference/docs/*
+.vercel
